@@ -94,3 +94,4 @@ check the formatting before each commit.
 - [Task 3: Download or share your design](docs/how-to/download-and-share-your-design.md)
 - [Reference: terms and interface elements](docs/reference.md)
 - [Troubleshooting](docs/troubleshooting.md)
+For frequently asked questions, check [FAQ](./faq.md)
