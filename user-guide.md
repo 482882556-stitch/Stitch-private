@@ -23,6 +23,8 @@ There are two ways to start your design:
 - **Shapes**: In **Elements**, select shapes like circles, rectangles and lines. Resize and change their colour.
 - Note: Some photos and graphics are Canva Pro assets and require a paid subscription.
 
+![Add free images from the Photos panel](./assets/add_elements.png)
+
 ## 5. Adjust layout
 - Drag elements to move them.
 - Drag the corner handles to resize.
@@ -41,6 +43,8 @@ There are two ways to start your design:
 2. Type the email of your collaborator, or copy the share link.
 3. Change the permission: “Can edit”, “Can comment”, or “Can view”.
 4. Send the link. Other people can work on the design together.
+
+![Set sharing permissions in Canva](./assets/share_permission.png)
 
 ## Common tips
 - Use the undo arrow if you make a mistake.
