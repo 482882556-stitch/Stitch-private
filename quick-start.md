@@ -1,67 +1,52 @@
-# Quick Start Guide for Stitch
+# Quick Start Guide for Canva
 
 ## Overview
-Stitch is [your 1-sentence product definition from Week4.md].
-It solves [the pain point your product addresses].
-This guide shows users how to try and use Stitch step by step.
+Canva is an online drag-and-drop design tool.
+This guide walks you through one core task: create a simple social media post from a template and download it to your computer.
 
 ## Target Users
-Stitch is designed for these users:
-- [User group 1]
-- [User group 2]
-- [User group 3]
+- University students who are new to graphic design
+- Users who need quick visuals for coursework or club events
 
 ## Prerequisites
 Before you start, prepare:
 1. Stable internet connection
 2. Modern web browser (Chrome, Edge, Safari)
-3. [Any other requirements, leave blank if none]
+3. A free Canva account
 
-## Step 1: Access Stitch
+## Step 1: Open Canva and sign in
 1. Open your web browser.
-2. Visit the product link: [your product link]
-3. Wait for the page to load completely.
-
+2. Go to https://www.canva.com
+3. Sign in to your Canva account.
 > Troubleshooting: If the page cannot load, refresh the browser and check your network.
 
-## Step 2: Start a new project
-1. On the homepage, click **Get Started**.
-2. Complete sign-in / use guest mode if required.
-3. Create a new project and name it clearly.
+## Step 2: Choose a template
+1. On the Canva homepage, click the search bar.
+2. Type “social media post”.
+3. Select a free template from the results. Avoid templates marked “Pro”.
 
-> Tip: Use a meaningful project name for easy management.
+## Step 3: Edit the template
+1. Click the sample text and replace it with your own content.
+2. Click images or shapes to adjust their size and colour.
+3. Keep your design simple for this first task.
 
-## Step 3: Use the core function
-1. Find the main tool from the sidebar.
-2. Upload or import your materials.
-3. Adjust settings to match your needs.
-4. Preview the output in real time.
+## Step 4: Download your finished post
+1. Check that your design looks complete.
+2. Click the **Share** button at the top-right corner.
+3. Select **Download**.
+4. Choose PNG or JPG as the file format.
+5. Click Download and save the file on your computer.
 
-## Step 4: Save and export your work
-1. Click Save regularly to avoid losing progress.
-2. When finished, open the export panel.
-3. Choose your output format.
-4. Download the final file to your device.
-
-## Core Features
-- Feature 1: [short description]
-- Feature 2: [short description]
-- Feature 3: [short description]
-
-## Key Benefits
-- Helps users solve [target problem]
-- Reduces repetitive work and saves time
-- Simple workflow, no complex training required
+## Result check
+You have a finished social media image saved locally.
 
 ## Common Issues & Fixes
 | Problem | Solution |
 | ---- | ---- |
 | Slow page loading | Close extra browser tabs and check Wi-Fi |
-| Failed to save | Clear browser cache or free up storage |
-| Export error | Try another export format |
+| Cannot download | Confirm you are using a free template, not Pro-only content |
+| Text box cannot be edited | Select the text box again; some elements are locked by the template |
 
 ## Related Documents
-- Full project proposal: [Week4.md](./Week4.md)
-
-## Next Steps
-After your first trial, you can explore advanced options and share your results.
+- [User Guide](./user-guide.md)
+- [FAQ](./faq.md)
